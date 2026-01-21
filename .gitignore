@@ -1,0 +1,100 @@
+# =====================================================
+# Model Weights & Checkpoints (NEVER commit these)
+# =====================================================
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.gguf
+
+# Training outputs
+checkpoints/
+checkpoint/
+outputs/
+output/
+runs/
+logs/
+
+# Hugging Face cache & artifacts
+.cache/
+hf_cache/
+huggingface/
+*.lock
+
+# =====================================================
+# Datasets & Generated Data
+# =====================================================
+data/raw/
+data/cache/
+data/tmp/
+*.parquet
+*.arrow
+*.jsonl.tmp
+
+# =====================================================
+# Documents (exclude PDFs explicitly)
+# =====================================================
+*.pdf
+
+# =====================================================
+# Audio / Whisper datasets
+# =====================================================
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+
+# =====================================================
+# Knowledge Distillation Artifacts
+# =====================================================
+distilled/
+teacher_outputs/
+student_outputs/
+student_logits/
+teacher_logits/
+*.npz
+*.npy
+
+# =====================================================
+# Ollama / Inference Artifacts
+# =====================================================
+ollama_models/
+Modelfile.lock
+
+# =====================================================
+# Experiment Tracking
+# =====================================================
+wandb/
+mlruns/
+tensorboard/
+tb_logs/
+
+# =====================================================
+# Python / Notebooks
+# =====================================================
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+.env.local
+
+# =====================================================
+# OS / Editor Files
+# =====================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =====================================================
+# Temporary / Misc
+# =====================================================
+*.log
+*.tmp
+*.bak
